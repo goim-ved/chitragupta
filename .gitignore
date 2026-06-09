@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+metastore_db/
+spark-warehouse/
+derby.log
+airflow.db
+logs/
+.env
+*.pem
